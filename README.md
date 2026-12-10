@@ -12,7 +12,7 @@
 
 ## 特性
 
-- **98 个可复用组件**：13 种边框、12 种装饰、10 个图表、9 个标题、9 个指标、13 个弹窗、6 个地标、6 个数据组件，以及按钮、Loading、轮播表等。
+- **可复用组件**：覆盖标题、边框、装饰、指标、地标、弹窗、图表、数据组件，以及按钮、Loading、轮播表、排名轮播表、其他组件与整屏布局。
 - **纯 SVG / CSS 动效**：边框、装饰、水球、环形图、坐标点不依赖图表库，颜色通过 props 注入。
 - **TypeScript 类型完整**：每个组件导出 Props 类型，构建时生成 `.d.ts`。
 - **按需引入**：每个组件独立目录、独立 `install`，支持 `import { DvBorderBox8 }`。
@@ -147,7 +147,7 @@ npm run demo:dev
 ```text
 公共组件/
 ├─ packages/data-screen-vue3/          # 组件库
-│  ├─ src/components/                  # 98 个组件，独立目录
+│  ├─ src/components/                  # 组件目录
 │  ├─ src/shared/                      # 颜色、格式化、尺寸监听、install
 │  ├─ tests/                           # Vitest + @vue/test-utils，101 个用例
 │  ├─ dist/                            # 构建产物（ESM / CJS / d.ts / style.css）

@@ -14,6 +14,14 @@
     "typescript"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lazylyn/data-screen-vue3.git"
+  },
+  "homepage": "https://github.com/lazylyn/data-screen-vue3",
+  "bugs": {
+    "url": "https://github.com/lazylyn/data-screen-vue3/issues"
+  },
   "type": "module",
   "files": [
     "dist/**/*.js",

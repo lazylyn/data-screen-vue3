@@ -113,7 +113,6 @@ const totalCount = computed(() =>
 
     <div class="section-heading">
       <h2>组件分类</h2>
-      <span>共 {{ totalCount }} 个组件</span>
     </div>
 
     <div class="category-grid">

@@ -148,9 +148,14 @@ watch(
         </div>
         <div class="topbar__right">
           <span class="topbar__tag">Vue 3 · TypeScript</span>
-          <router-link :to="{ name: 'dashboard' }" target="_blank" class="topbar__link">
-            打开大屏示例 ↗
-          </router-link>
+          <a
+            href="https://github.com/lazylyn/data-screen-vue3"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="topbar__link"
+          >
+            GitHub ↗
+          </a>
         </div>
       </header>
 

@@ -2,6 +2,10 @@
   "name": "data-screen-workspace",
   "version": "0.0.0",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lazylyn/data-screen-vue3.git"
+  },
   "type": "module",
   "description": "Vue 3 数据大屏公共封装组件库工作区",
   "workspaces": [
@@ -16,7 +20,7 @@
     "demo:dev": "npm --prefix examples/playground run dev",
     "demo:build": "npm --prefix examples/playground run build",
     "demo:preview": "npm --prefix examples/playground run preview",
-    "publish:lib": "cd packages/data-screen-vue3 && npm publish",
+    "publish:lib": "npm publish --workspace @data-screen/vue3 --access public",
     "publish:otp": "powershell -ExecutionPolicy Bypass -File scripts/publish.ps1"
   },
   "devDependencies": {
@@ -32,5 +36,8 @@
     "vitest": "^2.1.9",
     "vue": "^3.5.47",
     "vue-tsc": "^2.2.12"
+  },
+  "dependencies": {
+    "@data-screen/vue3": "^1.0.0"
   }
 }

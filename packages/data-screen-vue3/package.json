@@ -1,0 +1,64 @@
+{
+  "name": "@data-screen/vue3",
+  "version": "1.0.0",
+  "description": "Vue 3 数据大屏组件库：边框、装饰、数据组件、图表、标题栏、弹窗、地标、指标卡与整屏布局，参照 DataV 设计。",
+  "keywords": [
+    "vue",
+    "vue3",
+    "datav",
+    "data-screen",
+    "big-screen",
+    "dashboard",
+    "visualization",
+    "components",
+    "typescript"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.cjs",
+    "dist/**/*.css",
+    "dist/**/*.d.ts",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/data-screen-vue3.cjs",
+  "module": "./dist/data-screen-vue3.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/data-screen-vue3.js",
+      "require": "./dist/data-screen-vue3.cjs"
+    },
+    "./style.css": "./dist/style.css",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vue-tsc --noEmit -p tsconfig.json && vite build",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build && npm run test"
+  },
+  "peerDependencies": {
+    "echarts": "^5.4.0 || ^6.0.0",
+    "vue": "^3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "echarts": {
+      "optional": true
+    }
+  }
+}

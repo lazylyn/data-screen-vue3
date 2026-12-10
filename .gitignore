@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-artifacts/
+.npm-cache/
+.tmp/
+.chrome-profile*/
+screenshots/
+coverage/
+*.log
+.DS_Store
+examples/playground/node_modules/
+examples/playground/dist/

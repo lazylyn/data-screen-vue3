@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Data Screen UI · Logo</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        display: flex;
+        flex-direction: column;
+        gap: 44px;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        color: #eafcff;
+        font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        background:
+          radial-gradient(circle at 50% 30%, rgba(0, 194, 255, 0.14), transparent 55%),
+          linear-gradient(rgba(0, 194, 255, 0.05) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(0, 194, 255, 0.05) 1px, transparent 1px),
+          #050b18;
+        background-size: 100% 100%, 32px 32px, 32px 32px, 100% 100%;
+      }
+      .mark {
+        width: 176px;
+        height: 176px;
+        filter: drop-shadow(0 0 42px rgba(0, 194, 255, 0.4));
+      }
+      .wordmark {
+        width: 520px;
+        max-width: 84vw;
+      }
+      .sizes {
+        display: flex;
+        gap: 26px;
+        align-items: flex-end;
+      }
+      .sizes img { display: block; }
+      .sizes .s48 { width: 48px; height: 48px; }
+      .sizes .s32 { width: 32px; height: 32px; }
+      .sizes .s24 { width: 24px; height: 24px; }
+      .palette {
+        display: flex;
+        gap: 18px;
+      }
+      .light-card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        padding: 26px 40px;
+        background: #ffffff;
+        border-radius: 16px;
+      }
+      .light-wordmark { width: 420px; }
+      .light-card span {
+        font-size: 11px;
+        color: #94a3b8;
+        letter-spacing: 0.04em;
+      }
+      .swatch {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+        font-size: 11px;
+        color: rgba(207, 232, 255, 0.55);
+        letter-spacing: 0.06em;
+      }
+      .swatch i {
+        display: block;
+        width: 44px;
+        height: 44px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <img class="mark" src="../examples/playground/public/logo.svg" alt="mark" />
+    <img class="wordmark" src="../examples/playground/public/logo-wordmark-dark.svg" alt="wordmark" />
+
+    <div class="sizes">
+      <img class="s48" src="../examples/playground/public/logo.svg" alt="48" />
+      <img class="s32" src="../examples/playground/public/logo.svg" alt="32" />
+      <img class="s24" src="../examples/playground/public/logo.svg" alt="24" />
+    </div>
+
+    <div class="light-card">
+      <img class="light-wordmark" src="../examples/playground/public/logo-wordmark.svg" alt="wordmark light" />
+      <span>浅色背景版本 · logo-wordmark.svg</span>
+    </div>
+
+    <div class="palette">
+      <div class="swatch"><i style="background:#4c9bff"></i>#4C9BFF</div>
+      <div class="swatch"><i style="background:#2f6bff"></i>#2F6BFF</div>
+      <div class="swatch"><i style="background:#1d4ed8"></i>#1D4ED8</div>
+      <div class="swatch"><i style="background:#67e8f9"></i>#67E8F9</div>
+      <div class="swatch"><i style="background:#c7d2fe"></i>#C7D2FE</div>
+      <div class="swatch"><i style="background:#eaf2ff"></i>#EAF2FF</div>
+    </div>
+  </body>
+</html>

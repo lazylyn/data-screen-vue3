@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ds-tile" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4C9BFF" />
+      <stop offset="0.55" stop-color="#2F6BFF" />
+      <stop offset="1" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#ds-tile)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5" />
+
+  <rect x="13" y="34" width="9" height="15" rx="4.5" fill="#C7D2FE" />
+  <rect x="27.5" y="24" width="9" height="25" rx="4.5" fill="#EAF2FF" />
+  <rect x="42" y="13" width="9" height="36" rx="4.5" fill="#67E8F9" />
+</svg>

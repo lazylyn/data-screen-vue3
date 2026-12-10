@@ -1,6 +1,6 @@
 # @data-screen/vue3
 
-Vue 3 数据大屏组件库（参照 DataV 设计），提供边框、装饰、数据组件、图表、标题栏、弹窗、地标、指标卡与整屏布局等能力，支持全量注册或按需引入。
+Vue 3 数据大屏组件库（参照 DataV 设计），共 **98 个组件**，提供边框、装饰、数据组件、图表、标题栏、弹窗、地标、指标卡与整屏布局等能力，支持全量注册或按需引入。
 
 ## 安装
 
@@ -35,7 +35,7 @@ import { DvBorderBox8, DvStatCard, DvLineChart, DvScreenLayout } from '@data-scr
 - 指标：`DvMetricBadge`、`DvMetricRow`、`DvMetricTable`、`DvRiskTag`、`DvStatusTag`
 - 标题：`DvTitleBar`、`DvPageTitle`、`DvSectionTitle`、`DvTitleTabs`、`DvTitleNav`、`DvSmallTitle`、`DvBannerTitle`、`DvCompanyTitle`
 - 地标：`DvMarker`、`DvPointMarker`、`DvPlate`、`DvLabel`、`DvPedestal`、`DvBadge`、`DvMapPopup`
-- 弹窗：`DvDialog`、`DvAlertCard`、`DvPersonCard`、`DvSteps`、`DvResult`
+- 弹窗：`DvDialog`、`DvAlertCard`、`DvPersonCard`、`DvEventPopup`、`DvFormPopup`、`DvWarningPopup`、`DvProfilePopup`、`DvFacePopup`、`DvEnergyPopup`、`DvMapPopup`、`DvMetricTable`、`DvStatusTag`、`DvRiskTag`、`DvSteps`、`DvResult`
 - 通用 UI：`DvLoading`、`DvBackground`、`DvButton`、`DvFrame`、`DvIconFrame`、`DvCenterRotate`、`DvPanel`、`DvScreenLayout`、`DvHoloCard`、`DvAuroraBackground`、`DvPulseRadar`
 
 ## 类型
